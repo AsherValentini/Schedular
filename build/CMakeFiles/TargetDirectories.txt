@@ -1,0 +1,3 @@
+/home/asher/mock-dsa-tests/Schedular/build/CMakeFiles/prog.dir
+/home/asher/mock-dsa-tests/Schedular/build/CMakeFiles/edit_cache.dir
+/home/asher/mock-dsa-tests/Schedular/build/CMakeFiles/rebuild_cache.dir
